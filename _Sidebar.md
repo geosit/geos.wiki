@@ -1,5 +1,0 @@
-SSS
-***
-# ccfcf
-## mmmmm
-### nnnnnn
